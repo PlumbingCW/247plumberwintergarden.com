@@ -35,6 +35,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -69,9 +83,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="pagehead has-hero"><img alt="Technician in a high-visibility vest working on a blue water line in an open trench" class="hero-bg" decoding="async" fetchpriority="high" height="788" src="/assets/img/water-line-repair.webp" width="1400"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> / <a href="/services/">Services</a> / <span aria-current="page">Water Line Repair</span></nav><div><span class="badge">24/7 Emergency Line Open</span></div>
 <h1>Emergency Water Line Repair in Winter Garden, FL</h1>
 <p class="service-hero-intake">When you call, tell us when the pressure dropped and whether you see wet ground along the water line.</p><p class="lead">The water service line runs underground from the meter to your house. A break can flood a yard or leave you with no water at all. Our 24/7 line is open. Shut off the valve at the house if you have one, and call if water is surfacing or the meter is racing.</p><a class="btn" href="tel:+14079648940">Call (407) 964-8940</a></div></div>
-<section class="sec"><div class="wrap twocol"><article class="spine-art"><section class="snode"><h2>When a water line break is an emergency</h2><p>The line from the meter to the house is buried, so the signs are indirect. A soft wet strip in the lawn when it has not rained, a meter that spins when everything is off, low pressure throughout the house and a sudden jump in your water bill are the signals.</p><div class="card-accent"><h3>What to check first</h3><ul class="iconlist"><li><span>Water bubbling up in the yard or along the pipe path.</span></li><li><span>A meter that moves with every fixture closed.</span></li><li><span>Pressure that has dropped at every tap.</span></li><li><span>A hissing sound near the meter or the house entry.</span></li><li><span>Sinkholes or soft spots over the line path.</span></li></ul></div></section>
+<section class="sec"><div class="wrap twocol"><article class="spine-art"><section class="snode" data-dispatch-edge="end"><h2>When a water line break is an emergency</h2><p>The line from the meter to the house is buried, so the signs are indirect. A soft wet strip in the lawn when it has not rained, a meter that spins when everything is off, low pressure throughout the house and a sudden jump in your water bill are the signals.</p><div class="card-accent"><h3>What to check first</h3><ul class="iconlist"><li><span>Water bubbling up in the yard or along the pipe path.</span></li><li><span>A meter that moves with every fixture closed.</span></li><li><span>Pressure that has dropped at every tap.</span></li><li><span>A hissing sound near the meter or the house entry.</span></li><li><span>Sinkholes or soft spots over the line path.</span></li></ul></div></section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+14079648940">Call (407) 964-8940</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+14079648940">Call (407) 964-8940</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
 <h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
 <p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
